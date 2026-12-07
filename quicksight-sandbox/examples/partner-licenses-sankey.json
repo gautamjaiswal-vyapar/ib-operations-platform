@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "mode": "analysis",
+  "activeSheetId": "sheet_partner_licenses",
+  "sheets": [
+    {
+      "id": "sheet_partner_licenses",
+      "name": "Partner licenses",
+      "filters": [],
+      "visuals": [
+        {
+          "id": "partner_license_flow",
+          "type": "sankey",
+          "title": "License distribution by team and cohort",
+          "subtitle": "Partner team → Cohort type → Volume bucket",
+          "measure": "field_5",
+          "aggregation": "sum",
+          "sankeyFields": ["field_0", "field_2", "field_3"],
+          "numberFormat": "number",
+          "filters": []
+        }
+      ]
+    }
+  ],
+  "filters": [],
+  "parameters": [],
+  "calculations": []
+}

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="700" viewBox="0 0 1050 700" role="img" aria-labelledby="title description">
+  <title id="title">How a Sankey turns rows into flows</title>
+  <desc id="description">Four input rows create five weighted links across Channel, Region, and Outcome. Digital sends 50 orders to West. West sends 40 to Won and 10 to Lost. Partner sends 20 to South and South sends 20 to Won.</desc>
+  <rect width="1050" height="700" rx="24" fill="#f6f7f4"/>
+  <g font-family="Inter, Arial, sans-serif" fill="#14213d">
+    <text x="48" y="61" font-size="34" font-weight="700">How a Sankey turns rows into flows</text>
+    <text x="48" y="96" font-size="17" fill="#425168">Choose stage columns in CSV column order. Sum Orders for each adjacent pair.</text>
+    <rect x="48" y="126" width="954" height="356" rx="16" fill="#ffffff" stroke="#dce2e8"/>
+    <g font-size="13" font-weight="700" fill="#425168">
+      <text x="100" y="164">CHANNEL</text>
+      <text x="488" y="164">REGION</text>
+      <text x="873" y="164">OUTCOME</text>
+    </g>
+    <g fill="none" stroke-opacity=".65">
+      <path d="M168 278 C280 278 385 278 496 278" stroke="#238776" stroke-width="100"/>
+      <path d="M508 268 C615 268 732 268 847 268" stroke="#238776" stroke-width="80"/>
+      <path d="M508 318 C615 318 732 394 847 394" stroke="#c37428" stroke-width="20"/>
+      <path d="M168 393 C280 393 385 393 496 393" stroke="#6555a3" stroke-width="40"/>
+      <path d="M508 393 C615 393 732 328 847 328" stroke="#6555a3" stroke-width="40"/>
+    </g>
+    <g fill="#14213d">
+      <rect x="156" y="228" width="12" height="100" rx="3"/>
+      <rect x="496" y="228" width="12" height="100" rx="3"/>
+      <rect x="847" y="228" width="12" height="120" rx="3"/>
+      <rect x="156" y="373" width="12" height="40" rx="3"/>
+      <rect x="496" y="373" width="12" height="40" rx="3"/>
+      <rect x="847" y="384" width="12" height="20" rx="3"/>
+    </g>
+    <g font-size="15" font-weight="700">
+      <text x="142" y="283" text-anchor="end">Digital</text>
+      <text x="142" y="398" text-anchor="end">Partner</text>
+      <text x="502" y="218" text-anchor="middle">West</text>
+      <text x="502" y="437" text-anchor="middle">South</text>
+      <text x="873" y="292">Won · 60</text>
+      <text x="873" y="399">Lost · 10</text>
+    </g>
+    <g font-size="15" font-weight="700" text-anchor="middle">
+      <text x="330" y="283">50</text>
+      <text x="330" y="398">20</text>
+      <text x="665" y="273">40</text>
+      <text x="701" y="423">10</text>
+      <text x="635" y="367">20</text>
+    </g>
+    <text x="70" y="458" font-size="14" fill="#425168">Band width represents orders. Read each stage boundary separately.</text>
+    <rect x="48" y="503" width="954" height="150" rx="16" fill="#ffffff" stroke="#dce2e8"/>
+    <text x="70" y="534" font-size="16" font-weight="700">Sample CSV rows</text>
+    <g font-family="Menlo, Consolas, monospace" font-size="14" fill="#34435a">
+      <text x="70" y="558">Channel,Region,Outcome,Orders</text>
+      <text x="70" y="577">Digital,West,Won,30</text>
+      <text x="70" y="596">Digital,West,Won,10</text>
+      <text x="70" y="615">Digital,West,Lost,10</text>
+      <text x="70" y="634">Partner,South,Won,20</text>
+    </g>
+    <text x="485" y="559" font-size="16" font-weight="700">Watch the two Digital → West → Won rows</text>
+    <text x="485" y="587" font-size="15" fill="#425168">They add 40 to Digital → West and 40 to West → Won.</text>
+    <text x="485" y="611" font-size="15" fill="#425168">The Lost row adds another 10 to Digital → West.</text>
+    <text x="485" y="635" font-size="15" fill="#425168">Digital → West therefore totals 50.</text>
+  </g>
+</svg>

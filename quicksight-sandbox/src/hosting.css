@@ -1,0 +1,38 @@
+.host-panel {
+  max-width: 1200px;
+  margin: 24px auto;
+  padding: 0 20px 24px;
+}
+.host-panel > header, .host-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.host-panel > header h1 { margin: 4px 0; }
+.host-panel > header span, .host-list small, .host-card p { color: var(--muted); }
+.host-status { min-height: 1.5em; }
+.host-grid { display: grid; grid-template-columns: minmax(230px, 1fr) minmax(0, 2fr); gap: 16px; align-items: start; }
+.host-stack { min-width: 0; display: grid; gap: 16px; }
+.host-card, .host-panel > form {
+  background: var(--surface, #fff);
+  border: 1px solid var(--line);
+  padding: 16px;
+  border-radius: 12px;
+  min-width: 0;
+}
+.host-panel > form { max-width: 420px; }
+.host-card h2 { margin: 0 0 8px; }
+.host-panel form { display: grid; gap: 8px; margin-top: 12px; }
+.host-card form + form { border-top: 1px solid var(--line); padding-top: 12px; }
+.host-panel label { display: grid; gap: 4px; min-width: 0; }
+.host-panel .check-row { display: flex; gap: 8px; align-items: center; }
+.host-panel input:not([type=checkbox]), .host-panel select { width: 100%; min-width: 0; }
+.host-panel button { justify-self: start; min-height: 34px; }
+.host-panel[aria-busy=true] { cursor: progress; }
+.host-list, .host-diff { list-style: none; margin: 10px 0; padding: 0; }
+.host-list li, .host-diff li { padding: 8px 0; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+.host-list small { display: block; }
+.host-panel pre { max-height: 220px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+.host-conflict { padding: 8px 0; border-bottom: 1px solid var(--line); }
+@media (max-width: 720px) { .host-grid { grid-template-columns: minmax(0,1fr); } }

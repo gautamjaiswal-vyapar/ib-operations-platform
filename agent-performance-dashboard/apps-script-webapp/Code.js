@@ -9,7 +9,7 @@ const IPT_DASHBOARD = Object.freeze({
   cacheSeconds: 4 * 60 * 60,
   cacheChunkBytes: 70 * 1024,
   cacheChunkRows: 200,
-  refreshHours: [10, 14, 18, 22]
+  refreshHours: [9, 12, 13, 17, 19, 20]
 });
 
 function doGet() {
